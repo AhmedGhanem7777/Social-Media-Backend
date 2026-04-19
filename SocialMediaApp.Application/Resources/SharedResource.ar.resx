@@ -1,0 +1,411 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AcceptFriendRequest.Success" xml:space="preserve">
+    <value>تم قبول طلب الصداقة بنجاح</value>
+  </data>
+  <data name="Addressee.NotFound" xml:space="preserve">
+    <value>المستخدم غير موجود</value>
+  </data>
+  <data name="Failed.AcceptRequest" xml:space="preserve">
+    <value>فشل في قبول طلب الصداقة</value>
+  </data>
+  <data name="Failed.Request" xml:space="preserve">
+    <value>فشل في إرسال طلب الصداقة</value>
+  </data>
+  <data name="Friend.Success" xml:space="preserve">
+    <value>تم إرسال طلب الصداقة بنجاح</value>
+  </data>
+  <data name="Friendship.Exist" xml:space="preserve">
+    <value>طلب الصداقة موجود بالفعل</value>
+  </data>
+  <data name="FriendRequest.NotFound" xml:space="preserve">
+    <value>لم يتم العثور على طلب الصداقة</value>
+  </data>
+  <data name="FriendRequest.Invalid" xml:space="preserve">
+    <value>طلب الصداقة لم يعد قيد الانتظار</value>
+  </data>
+  <data name="RejectFriendRequest.Success" xml:space="preserve">
+    <value>تم رفض طلب الصداقة بنجاح</value>
+  </data>
+  <data name="Failed.UpdateRequest" xml:space="preserve">
+    <value>فشل تحديث طلب الصداقة</value>
+  </data>
+  <data name="DeletedFriendRequest.Success" xml:space="preserve">
+    <value>تم إزالة الصديق بنجاح</value>
+  </data>
+  <data name="User.NotFound" xml:space="preserve">
+    <value>المستخدم غير موجود</value>
+  </data>
+  <data name="InvalidCredentials" xml:space="preserve">
+    <value>اسم المستخدم أو البريد الإلكتروني أو كلمة المرور غير صحيحة</value>
+  </data>
+  <data name="DisabledUser" xml:space="preserve">
+    <value>المستخدم معطل، يرجى التواصل مع المسؤول</value>
+  </data>
+  <data name="LockedUser" xml:space="preserve">
+    <value>تم قفل حسابك لأسباب أمنية. يرجى المحاولة مرة أخرى بعد 5 دقائق</value>
+  </data>
+  <data name="InvalidJwtToken" xml:space="preserve">
+    <value>توكن Jwt غير صالح</value>
+  </data>
+  <data name="InvalidRefreshToken" xml:space="preserve">
+    <value>توكن التحديث غير صالح</value>
+  </data>
+  <data name="DuplicatedEmail" xml:space="preserve">
+    <value>يوجد مستخدم آخر بنفس البريد الإلكتروني</value>
+  </data>
+  <data name="DuplicatedUserName" xml:space="preserve">
+    <value>اسم المستخدم هذا مأخوذ بالفعل</value>
+  </data>
+  <data name="EmailNotConfirmed" xml:space="preserve">
+    <value>البريد الإلكتروني غير مؤكد</value>
+  </data>
+  <data name="EmailNotActive" xml:space="preserve">
+    <value>يرجى التواصل مع المسؤول لتفعيل حسابك</value>
+  </data>
+  <data name="InvalidCode" xml:space="preserve">
+    <value>الرمز غير صالح</value>
+  </data>
+  <data name="DuplicatedConfirmation" xml:space="preserve">
+    <value>البريد الإلكتروني تم تأكيده بالفعل</value>
+  </data>
+  <data name="UserNotFound" xml:space="preserve">
+    <value>المستخدم غير موجود</value>
+  </data>
+  <data name="InvalidRoles" xml:space="preserve">
+    <value>أدوار غير صالحة</value>
+  </data>
+  <data name="MissingEmail" xml:space="preserve">
+    <value>البريد الإلكتروني مطلوب</value>
+  </data>
+  <data name="MissingUserName" xml:space="preserve">
+    <value>اسم المستخدم مطلوب</value>
+  </data>
+  <data name="MissingPassword" xml:space="preserve">
+    <value>كلمة المرور مطلوبة</value>
+  </data>
+  <data name="EmailAlreadyConfirmed" xml:space="preserve">
+    <value>البريد الإلكتروني مؤكد بالفعل</value>
+  </data>
+  <data name="InvalidEmail" xml:space="preserve">
+    <value>تنسيق البريد الإلكتروني غير صالح</value>
+  </data>
+  <data name="WeakPassword" xml:space="preserve">
+    <value>يجب أن تكون كلمة المرور 8 أحرف على الأقل وتحتوي على حرف كبير واحد على الأقل، حرف صغير واحد على الأقل، ورقم واحد على الأقل</value>
+  </data>
+  <data name="PasswordsDoNotMatch" xml:space="preserve">
+    <value>كلمة المرور وتأكيد كلمة المرور غير متطابقتين.</value>
+  </data>
+  <data name="User.Suspended" xml:space="preserve">
+    <value>تم تعليق حسابك. يرجى الاتصال بالدعم.</value>
+  </data>
+  <data name="Validation.CurrentPasswordRequired" xml:space="preserve">
+    <value>كلمة المرور الحالية مطلوبة.</value>
+  </data>
+  <data name="Validation.NewPasswordRequired" xml:space="preserve">
+    <value>كلمة المرور الجديدة مطلوبة.</value>
+  </data>
+  <data name="Validation.ConfirmNewPasswordRequired" xml:space="preserve">
+    <value>تأكيد كلمة المرور الجديدة مطلوب.</value>
+  </data>
+  <data name="User.PasswordChanged" xml:space="preserve">
+    <value>تم تغيير كلمة المرور بنجاح.</value>
+  </data>
+  <data name="Validation.TokenRequired" xml:space="preserve">
+    <value>الرمز مطلوب.</value>
+  </data>
+  <data name="Validation.InvalidToken" xml:space="preserve">
+    <value>الرمز غير صالح أو منتهي الصلاحية.</value>
+  </data>
+  <data name="Validation.EmailMissingInToken" xml:space="preserve">
+    <value>البريد الإلكتروني مفقود في الرمز.</value>
+  </data>
+  <data name="User.EmailConfirmed" xml:space="preserve">
+    <value>تم تأكيد البريد الإلكتروني بنجاح.</value>
+  </data>
+  <data name="User.OTPGenerationFailed" xml:space="preserve">
+    <value>فشل في إنشاء رمز التحقق.</value>
+  </data>
+  <data name="User.ResetPasswordOtpSent" xml:space="preserve">
+    <value>تم إرسال رمز إعادة تعيين كلمة المرور إلى بريدك الإلكتروني.</value>
+  </data>
+  <data name="User.ResetPasswordFailed" xml:space="preserve">
+    <value>فشل إعادة تعيين كلمة المرور.</value>
+  </data>
+  <data name="User.InvalidOtp" xml:space="preserve">
+    <value>رمز التحقق غير صالح أو منتهي الصلاحية.</value>
+  </data>
+  <data name="User.PasswordResetSuccess" xml:space="preserve">
+    <value>تم إعادة تعيين كلمة المرور بنجاح.</value>
+  </data>
+  <data name="User.Unauthenticated" xml:space="preserve">
+    <value>المستخدم غير مسجل الدخول.</value>
+  </data>
+  <data name="Admin.UserBanned" xml:space="preserve">
+    <value>تم حظر المستخدم بنجاح.</value>
+  </data>
+  <data name="Admin.UserUnbanned" xml:space="preserve">
+    <value>تم إلغاء حظر المستخدم بنجاح.</value>
+  </data>
+  <data name="Admin.ReportNotFound" xml:space="preserve">
+    <value>لم يتم العثور على البلاغ.</value>
+  </data>
+  <data name="Admin.ReportResolved" xml:space="preserve">
+    <value>تم حل البلاغ بنجاح.</value>
+  </data>
+  <data name="Save.StoriesNotSupported" xml:space="preserve">
+    <value>لا يمكن حفظ القصص.</value>
+  </data>
+  <data name="Save.Saved" xml:space="preserve">
+    <value>تم الحفظ.</value>
+  </data>
+  <data name="Save.Unsaved" xml:space="preserve">
+    <value>تم إلغاء الحفظ.</value>
+  </data>
+  <data name="Report.ContentNotFound" xml:space="preserve">
+    <value>المحتوى غير موجود.</value>
+  </data>
+  <data name="Report.AlreadyReported" xml:space="preserve">
+    <value>لقد قمت بالفعل بالإبلاغ عن هذا المحتوى.</value>
+  </data>
+  <data name="Comment.StoriesNotAllowed" xml:space="preserve">
+    <value>التعليقات على القصص غير مسموح بها.</value>
+  </data>
+  <data name="Comment.ParentNotFound" xml:space="preserve">
+    <value>التعليق الأصلي غير موجود.</value>
+  </data>
+  <data name="Comment.ReplyNotification" xml:space="preserve">
+    <value>{0} رد على تعليقك.</value>
+  </data>
+  <data name="Comment.Notification" xml:space="preserve">
+    <value>{0} علق على {1} الخاص بك.</value>
+  </data>
+  <data name="Comment.NotFound" xml:space="preserve">
+    <value>التعليق غير موجود.</value>
+  </data>
+  <data name="Comment.UpdateForbidden" xml:space="preserve">
+    <value>ليس لديك إذن لتحديث هذا التعليق.</value>
+  </data>
+  <data name="Comment.DeleteForbidden" xml:space="preserve">
+    <value>ليس لديك إذن لحذف هذا التعليق.</value>
+  </data>
+  <data name="Comment.AlreadyLiked" xml:space="preserve">
+    <value>أعجبك بالفعل.</value>
+  </data>
+  <data name="Comment.LikeNotFound" xml:space="preserve">
+    <value>الإعجاب غير موجود.</value>
+  </data>
+  <data name="Post.UploadFailed" xml:space="preserve">
+    <value>فشل في تحميل محتوى المنشور.</value>
+  </data>
+  <data name="Post.NewNotification" xml:space="preserve">
+    <value>منشور جديد من {0}.</value>
+  </data>
+  <data name="Post.NotFound" xml:space="preserve">
+    <value>المنشور غير موجود.</value>
+  </data>
+  <data name="Post.ShareNotification" xml:space="preserve">
+    <value>{0} شارك منشورك.</value>
+  </data>
+  <data name="Reel.UploadFailed" xml:space="preserve">
+    <value>فشل في تحميل فيديو الريل.</value>
+  </data>
+  <data name="Reel.NewNotification" xml:space="preserve">
+    <value>ريل جديد من {0}.</value>
+  </data>
+  <data name="Reel.NotFound" xml:space="preserve">
+    <value>الريل غير موجود.</value>
+  </data>
+  <data name="Reel.ShareNotification" xml:space="preserve">
+    <value>{0} شارك الريل الخاص بك.</value>
+  </data>
+  <data name="Story.NotFound" xml:space="preserve">
+    <value>القصة غير موجودة.</value>
+  </data>
+  <data name="Story.UploadFailed" xml:space="preserve">
+    <value>فشل في تحميل محتوى القصة.</value>
+  </data>
+  <data name="Story.NewNotification" xml:space="preserve">
+    <value>قصة جديدة من {0}.</value>
+  </data>
+  <data name="Feed.InvalidContentType" xml:space="preserve">
+    <value>نوع محتوى غير صالح للوجبة.</value>
+  </data>
+  <data name="Feed.ViewRecordFailed" xml:space="preserve">
+    <value>فشل في تسجيل مشاهدات المحتوى.</value>
+  </data>
+  <data name="Common.Someone" xml:space="preserve">
+    <value>شخص ما</value>
+  </data>
+  <data name="Hide.Hidden" xml:space="preserve">
+    <value>تم إخفاء المحتوى.</value>
+  </data>
+  <data name="Hide.Unhidden" xml:space="preserve">
+    <value>تم إلغاء إخفاء المحتوى.</value>
+  </data>
+  <data name="Like.StoriesNotSupported" xml:space="preserve">
+    <value>لا يمكن الإعجاب بالقصص.</value>
+  </data>
+  <data name="Like.Unliked" xml:space="preserve">
+    <value>تم إلغاء الإعجاب.</value>
+  </data>
+  <data name="Like.Liked" xml:space="preserve">
+    <value>تم الإعجاب.</value>
+  </data>
+  <data name="Like.Notification" xml:space="preserve">
+    <value>{0} أعجب بـ {1} الخاص بك.</value>
+  </data>
+  <data name="Notification.NotFound" xml:space="preserve">
+    <value>التنبيه غير موجود.</value>
+  </data>
+  <data name="Friend.RequestSelf" xml:space="preserve">
+    <value>لا يمكنك إرسال طلب صداقة لنفسك.</value>
+  </data>
+  <data name="Friend.AlreadyExists" xml:space="preserve">
+    <value>الصداقة أو الطلب موجود بالفعل.</value>
+  </data>
+  <data name="Friend.EmailSubject" xml:space="preserve">
+    <value>طلب صداقة جديد</value>
+  </data>
+  <data name="Friend.EmailBody" xml:space="preserve">
+    <value>لديك طلب صداقة جديد.</value>
+  </data>
+  <data name="Friend.RequestNotFound" xml:space="preserve">
+    <value>لم يتم العثور على طلب صداقة معلق.</value>
+  </data>
+  <data name="Friend.AlreadyAccepted" xml:space="preserve">
+    <value>طلب الصداقة مقبول بالفعل.</value>
+  </data>
+  <data name="Friend.NotFound" xml:space="preserve">
+    <value>الصداقة غير موجودة.</value>
+  </data>
+  <data name="Friend.FollowNotification" xml:space="preserve">
+    <value>{0} بدأ في متابعتك.</value>
+  </data>
+  <data name="Post.DeleteForbidden" xml:space="preserve">
+    <value>ليس لديك إذن لحذف هذا المنشور.</value>
+  </data>
+  <data name="Post.EmptyPost" xml:space="preserve">
+    <value>لا يمكن أن يكون المنشور فارغاً. يرجى تقديم نص أو وسائط.</value>
+  </data>
+  <data name="Reel.DeleteForbidden" xml:space="preserve">
+    <value>ليس لديك إذن لحذف هذا الريل.</value>
+  </data>
+</root>
